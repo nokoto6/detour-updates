@@ -1,9 +1,9 @@
 {
- "version": "1.22.30",
- "fdd": "detour-fdd-1.22.30.zip",
- "single": "detour-single-1.22.30.zip",
+ "version": "1.22.31",
+ "fdd": "detour-fdd-1.22.31.zip",
+ "single": "detour-single-1.22.31.zip",
  "sha256": {
-  "fdd": "c9109b5235ba60a3471bd34d27ed31008aa8a1b7b1a8f75d38a0f28ca6b80b5c",
-  "single": "8412fd8ff19320ad5ee1200bcc7a9b8166f4fb0aa5373685e4793e8ecdc05c45"
+  "fdd": "a3ce55254b6ee6bc5dcbb9f7f1adb4cfdfe7db8c25aab69392e9372ba28b7065",
+  "single": "15c33e805efbf0ab76d9c0daf34d0efbd91f0f05948673e553f0d0eec9f02110"
  }
 }
